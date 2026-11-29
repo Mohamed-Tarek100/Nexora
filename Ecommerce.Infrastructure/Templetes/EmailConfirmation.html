@@ -1,0 +1,474 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="x-apple-disable-message-reformatting" />
+    <meta name="color-scheme" content="light dark" />
+    <meta name="supported-color-schemes" content="light dark" />
+    <title>Confirm your email | Nexora</title>
+    <style type="text/css">
+        @import url("https://fonts.googleapis.com/css?family=Nunito+Sans:400,600,700,800&display=swap");
+
+        body {
+            margin: 0;
+            padding: 0;
+            width: 100% !important;
+            background: #e9f1ec;
+            -webkit-text-size-adjust: none;
+        }
+
+        body, td, p, a, h1 {
+            font-family: "Nunito Sans", Helvetica, Arial, sans-serif;
+        }
+
+        table {
+            border-collapse: separate;
+        }
+
+        img {
+            border: 0;
+            display: block;
+        }
+
+        .wrapper {
+            background: #e9f1ec;
+            padding: 48px 16px;
+        }
+
+        .container {
+            width: 580px;
+            max-width: 100%;
+        }
+
+        /* Hero */
+        .hero {
+            background-color: #0b6b4d;
+            background-image: radial-gradient(circle at 88% 18%, rgba(255,255,255,0.18) 0%, rgba(255,255,255,0) 42%), radial-gradient(circle at 8% 90%, rgba(255,107,74,0.30) 0%, rgba(255,107,74,0) 38%), linear-gradient(140deg, #12936a 0%, #0b6b4d 55%, #064a35 100%);
+            border-radius: 22px 22px 0 0;
+            padding: 30px 40px 0;
+        }
+
+        .logo-mark {
+            width: 36px;
+            height: 36px;
+            background: #ffffff;
+            border-radius: 11px;
+            text-align: center;
+            color: #0b6b4d;
+            font-size: 19px;
+            font-weight: 800;
+            line-height: 36px;
+        }
+
+        .brand {
+            font-size: 20px;
+            font-weight: 800;
+            color: #ffffff;
+            text-decoration: none;
+            letter-spacing: 0.3px;
+            padding-left: 11px;
+        }
+
+        .hero-tag {
+            font-size: 13px;
+            font-weight: 600;
+            color: rgba(255,255,255,0.78);
+            text-align: right;
+        }
+
+        /* Store illustration */
+        .mock {
+            width: 340px;
+            background: #ffffff;
+            border-radius: 16px 16px 0 0;
+            padding: 18px 18px 16px;
+        }
+
+        .m-search {
+            background: #eef4f0;
+            border-radius: 10px;
+            height: 26px;
+        }
+
+        .m-search-bar {
+            background: #cfdcd4;
+            height: 7px;
+            border-radius: 4px;
+            font-size: 0;
+            line-height: 0;
+        }
+
+        .m-cart {
+            width: 26px;
+            height: 26px;
+            background: #ff6b4a;
+            border-radius: 13px;
+            color: #3a1006;
+            font-size: 12px;
+            font-weight: 800;
+            line-height: 26px;
+            text-align: center;
+        }
+
+        .pill-on {
+            background: #0b6b4d;
+            border-radius: 9px;
+            height: 17px;
+            font-size: 0;
+            line-height: 0;
+        }
+
+        .pill {
+            background: #e4eee8;
+            border-radius: 9px;
+            height: 17px;
+            font-size: 0;
+            line-height: 0;
+        }
+
+        .m-bar-dark {
+            background: #0f2a20;
+            height: 8px;
+            border-radius: 4px;
+            font-size: 0;
+            line-height: 0;
+        }
+
+        .m-price {
+            background: #ff6b4a;
+            height: 8px;
+            border-radius: 4px;
+            font-size: 0;
+            line-height: 0;
+        }
+
+        .m-img1 {
+            background: #d6efe3;
+            height: 74px;
+            border-radius: 12px;
+        }
+
+        .m-img2 {
+            background: #ffe3da;
+            height: 74px;
+            border-radius: 12px;
+        }
+
+        .m-img3 {
+            background: #fdf0cf;
+            height: 74px;
+            border-radius: 12px;
+        }
+
+        .m-new {
+            display: inline-block;
+            background: #0f2a20;
+            color: #ffffff;
+            font-size: 9px;
+            font-weight: 800;
+            letter-spacing: 0.5px;
+            padding: 3px 7px;
+            border-radius: 8px;
+            line-height: 1.2;
+        }
+
+        /* Body */
+        .card {
+            background: #ffffff;
+            border-radius: 0 0 22px 22px;
+            padding: 42px 48px 38px;
+        }
+
+        h1 {
+            margin: 0 0 14px;
+            font-size: 28px;
+            line-height: 1.22;
+            font-weight: 800;
+            color: #0e2a20;
+            letter-spacing: -0.6px;
+        }
+
+        p {
+            margin: 0 0 30px;
+            font-size: 16px;
+            line-height: 1.7;
+            color: #566a60;
+        }
+
+        .btn {
+            display: inline-block;
+            background: #0b6b4d;
+            color: #ffffff !important;
+            font-size: 16px;
+            font-weight: 700;
+            text-decoration: none;
+            padding: 16px 40px;
+            border-radius: 12px;
+            box-shadow: 0 8px 18px rgba(11, 107, 77, 0.30);
+        }
+
+        .fallback {
+            background: #f2f7f4;
+            border-radius: 12px;
+            padding: 16px 18px;
+        }
+
+        .small {
+            font-size: 13px;
+            line-height: 1.5;
+            color: #6b8077;
+            margin: 0 0 6px;
+        }
+
+        .link {
+            font-size: 13px;
+            line-height: 1.5;
+            color: #0b6b4d;
+            word-break: break-all;
+            margin: 0;
+        }
+
+        .footer {
+            padding: 28px 12px 0;
+            text-align: center;
+            font-size: 12px;
+            line-height: 1.7;
+            color: #84968c;
+        }
+
+        .preheader {
+            display: none !important;
+            visibility: hidden;
+            mso-hide: all;
+            font-size: 1px;
+            line-height: 1px;
+            max-height: 0;
+            max-width: 0;
+            opacity: 0;
+            overflow: hidden;
+        }
+
+        @media only screen and (max-width: 600px) {
+            .wrapper {
+                padding: 20px 12px !important;
+            }
+
+            .hero {
+                padding: 24px 20px 0 !important;
+                border-radius: 16px 16px 0 0 !important;
+            }
+
+            .card {
+                padding: 32px 24px 28px !important;
+                border-radius: 0 0 16px 16px !important;
+            }
+
+            h1 {
+                font-size: 23px !important;
+            }
+
+            .btn {
+                display: block !important;
+                text-align: center !important;
+                padding: 16px 20px !important;
+            }
+
+            .mock {
+                width: 100% !important;
+                max-width: 290px !important;
+            }
+
+            .hero-tag {
+                display: none !important;
+            }
+        }
+
+        @media (prefers-color-scheme: dark) {
+            body, .wrapper {
+                background: #07100c !important;
+            }
+
+            .hero {
+                background-color: #0a5a40 !important;
+                background-image: radial-gradient(circle at 88% 18%, rgba(255,255,255,0.10) 0%, rgba(255,255,255,0) 42%), linear-gradient(140deg, #0f7a57 0%, #0a5a40 55%, #063d2b 100%) !important;
+            }
+
+            .card {
+                background: #0f1a15 !important;
+            }
+
+            h1 {
+                color: #effaf4 !important;
+            }
+
+            p {
+                color: #a8bdb2 !important;
+            }
+
+            .btn {
+                background: #4fd1a1 !important;
+                color: #03271a !important;
+                box-shadow: none !important;
+            }
+
+            .link {
+                color: #6ee7b7 !important;
+            }
+
+            .fallback {
+                background: #16241d !important;
+            }
+
+            .small {
+                color: #8ca89a !important;
+            }
+
+            .footer {
+                color: #6a8578 !important;
+            }
+        }
+
+        :root {
+            color-scheme: light dark;
+            supported-color-schemes: light dark;
+        }
+    </style>
+</head>
+<body>
+    <span class="preheader">Confirm your email address to activate your Nexora account and start shopping.</span>
+
+    <table width="100%" cellpadding="0" cellspacing="0" role="presentation">
+        <tr>
+            <td class="wrapper" align="center">
+                <table class="container" width="580" cellpadding="0" cellspacing="0" role="presentation">
+
+                    <!-- Hero -->
+                    <tr>
+                        <td class="hero" align="center" bgcolor="#0b6b4d">
+
+                            <table width="100%" cellpadding="0" cellspacing="0" role="presentation" style="margin-bottom: 30px;">
+                                <tr>
+                                    <td align="left">
+                                        <table cellpadding="0" cellspacing="0" role="presentation">
+                                            <tr>
+                                                <td class="logo-mark" width="36" height="36" align="center">N</td>
+                                                <td><a href="https://example.com" class="brand">Nexora</a></td>
+                                            </tr>
+                                        </table>
+                                    </td>
+                                    <td class="hero-tag" align="right">Shop smarter</td>
+                                </tr>
+                            </table>
+
+                            <!-- Store illustration -->
+                            <table class="mock" cellpadding="0" cellspacing="0" role="presentation" align="center" width="340">
+
+                                <!-- search + cart -->
+                                <tr>
+                                    <td style="padding-bottom: 14px;">
+                                        <table width="100%" cellpadding="0" cellspacing="0" role="presentation">
+                                            <tr>
+                                                <td class="m-search" style="padding: 0 12px;" valign="middle">
+                                                    <table width="50%" cellpadding="0" cellspacing="0" role="presentation"><tr><td class="m-search-bar" height="7">&nbsp;</td></tr></table>
+                                                </td>
+                                                <td width="10">&nbsp;</td>
+                                                <td width="26" align="right" valign="middle"><div class="m-cart">1</div></td>
+                                            </tr>
+                                        </table>
+                                    </td>
+                                </tr>
+
+                                <!-- category pills -->
+                                <tr>
+                                    <td style="padding-bottom: 14px;">
+                                        <table cellpadding="0" cellspacing="0" role="presentation">
+                                            <tr>
+                                                <td class="pill-on" width="46" height="17">&nbsp;</td>
+                                                <td width="6">&nbsp;</td>
+                                                <td class="pill" width="38" height="17">&nbsp;</td>
+                                                <td width="6">&nbsp;</td>
+                                                <td class="pill" width="52" height="17">&nbsp;</td>
+                                                <td width="6">&nbsp;</td>
+                                                <td class="pill" width="34" height="17">&nbsp;</td>
+                                            </tr>
+                                        </table>
+                                    </td>
+                                </tr>
+
+                                <!-- products -->
+                                <tr>
+                                    <td>
+                                        <table width="100%" cellpadding="0" cellspacing="0" role="presentation">
+                                            <tr>
+                                                <td width="31%" valign="top">
+                                                    <table width="100%" cellpadding="0" cellspacing="0" role="presentation">
+                                                        <tr><td class="m-img1" height="74" valign="top" style="padding: 7px;"><span class="m-new">NEW</span></td></tr>
+                                                        <tr><td style="padding-top: 10px;"><table width="80%" cellpadding="0" cellspacing="0" role="presentation"><tr><td class="m-bar-dark" height="8">&nbsp;</td></tr></table></td></tr>
+                                                        <tr><td style="padding-top: 7px;"><table width="45%" cellpadding="0" cellspacing="0" role="presentation"><tr><td class="m-price" height="8">&nbsp;</td></tr></table></td></tr>
+                                                    </table>
+                                                </td>
+                                                <td width="3.5%">&nbsp;</td>
+                                                <td width="31%" valign="top">
+                                                    <table width="100%" cellpadding="0" cellspacing="0" role="presentation">
+                                                        <tr><td class="m-img2" height="74">&nbsp;</td></tr>
+                                                        <tr><td style="padding-top: 10px;"><table width="65%" cellpadding="0" cellspacing="0" role="presentation"><tr><td class="m-bar-dark" height="8">&nbsp;</td></tr></table></td></tr>
+                                                        <tr><td style="padding-top: 7px;"><table width="55%" cellpadding="0" cellspacing="0" role="presentation"><tr><td class="m-price" height="8">&nbsp;</td></tr></table></td></tr>
+                                                    </table>
+                                                </td>
+                                                <td width="3.5%">&nbsp;</td>
+                                                <td width="31%" valign="top">
+                                                    <table width="100%" cellpadding="0" cellspacing="0" role="presentation">
+                                                        <tr><td class="m-img3" height="74">&nbsp;</td></tr>
+                                                        <tr><td style="padding-top: 10px;"><table width="75%" cellpadding="0" cellspacing="0" role="presentation"><tr><td class="m-bar-dark" height="8">&nbsp;</td></tr></table></td></tr>
+                                                        <tr><td style="padding-top: 7px;"><table width="40%" cellpadding="0" cellspacing="0" role="presentation"><tr><td class="m-price" height="8">&nbsp;</td></tr></table></td></tr>
+                                                    </table>
+                                                </td>
+                                            </tr>
+                                        </table>
+                                    </td>
+                                </tr>
+                            </table>
+
+                        </td>
+                    </tr>
+
+                    <!-- Card -->
+                    <tr>
+                        <td class="card">
+                            <h1>Welcome to Nexora, {{name}}</h1>
+                            <p>Confirm your email address to activate your account. Then you can save your favorites, track your orders, and check out faster.</p>
+
+                            <table cellpadding="0" cellspacing="0" role="presentation" width="100%" style="margin-bottom: 34px;">
+                                <tr>
+                                    <td>
+                                        <a href="{{action_url}}" class="btn" target="_blank">Confirm email address</a>
+                                    </td>
+                                </tr>
+                            </table>
+
+                            <table cellpadding="0" cellspacing="0" role="presentation" width="100%">
+                                <tr>
+                                    <td class="fallback">
+                                        <p class="small">Button not working? Paste this link into your browser:</p>
+                                        <p class="link">{{action_url}}</p>
+                                    </td>
+                                </tr>
+                            </table>
+                        </td>
+                    </tr>
+
+                    <!-- Footer -->
+                    <tr>
+                        <td class="footer">
+                            If you didn’t create a Nexora account, you can safely ignore this email.<br />
+                            Nexora &middot; 1234 Street Rd., Cairo, Egypt
+                        </td>
+                    </tr>
+
+                </table>
+            </td>
+        </tr>
+    </table>
+</body>
+</html>
