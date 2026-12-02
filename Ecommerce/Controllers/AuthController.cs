@@ -20,7 +20,7 @@ using System.Security.Claims;
 namespace Ecommerce.Api.Controllers
 {
     [Route("api/auth")]
-    public class AuthController(ISender sender,IEmailNotification emailNotification,IConfiguration configuration):ApiController
+    public class AuthController(ISender sender,IConfiguration configuration):ApiController
     {
 
         [HttpPost("login")]
@@ -81,7 +81,7 @@ namespace Ecommerce.Api.Controllers
 
             Response.SetAuthCookies(result.Value);
 
-            return Ok();
+            return Success("Refresh Token Go Succeefully");
 
         }
 

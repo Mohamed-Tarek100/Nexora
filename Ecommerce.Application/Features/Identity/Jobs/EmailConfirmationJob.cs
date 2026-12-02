@@ -6,10 +6,7 @@ using System.Text;
 
 namespace Ecommerce.Application.Features.Identity.Jobs
 {
-    public class EmailConfirmationJob(
-        IEmailNotification emailNotification,
-        IEmailBodyBuilder emailBodyBuilder
-        )
+    public class EmailConfirmationJob(IEmailNotification emailNotification,IEmailBodyBuilder emailBodyBuilder)
     {
         private readonly IEmailNotification _emailNotification = emailNotification;
         private readonly IEmailBodyBuilder _emailBodyBuilder = emailBodyBuilder;
